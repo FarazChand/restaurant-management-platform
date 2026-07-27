@@ -1,0 +1,194 @@
+Restaurant Management Platform
+******************************
+
+
+Note: These are general notes that I will be sorting into their own specific .txt files at a later time.
+
+"I designed and developed a restaurant management platform. The marketing site was built with WordPress and Elementor, using Custom Post Types, taxonomies, and Advanced Custom Fields so the client could manage menu items, testimonials, and locations without editing layouts. I integrated automation for reservations and built a separate Next.js dashboard for staff to manage reservations and monitor daily operations."
+
+Frontend:
+- webflow marketing website
+- webflow CMS for menu, testimonials, locations
+
+Automation:
+- Make or Zapier
+- reservation confirmations
+- contact form automation
+- newsletter signup
+
+Custom Code:
+- Javascript for advanced filtering and interactions
+
+React/Next JS:
+- admin dashboard
+- staff login
+- reservation management
+
+We want a project that shows that we can combine no-code with custom development, displaying the skills required
+to leverage both tools to create a real business solution
+
+**
+
+Business Requirements:
+-online presence
+-online menu
+-reservations
+-newsletter
+-contact page
+-staff dashboard
+
+
+**
+
+Customer Features:
+-Marketing Site Built entirely in Webflow.
+
+Pages:
+
+-Home
+-About
+-Menu
+-Reservations
+-Contact
+-Locations
+
+**
+
+CMS Collections:
+
+Menu Items
+
+- name
+- description
+- price
+- category
+- image
+- featured
+
+Categories
+
+- name
+- order
+
+Testimonials
+
+- customer
+- quote
+- rating
+
+Locations
+
+- city
+- address
+- phone
+- hours
+- map
+
+**
+
+Reservation Form:
+
+-Name
+-Email
+-Phone
+-Date
+-Time
+-Guests
+-Special Requests
+
+
+
+
+Homepage:
+
+Hero
+↓
+Features
+↓
+Featured Menu
+↓
+Testimonials
+↓
+Location
+↓
+Call to Action
+
+
+
+Responsibilities
+WordPress
+
+Content Management
+
+Menu items
+Testimonials
+Locations
+Marketing pages
+Next.js
+
+Business Operations
+
+Staff login
+Reservation management
+Dashboard
+Analytics
+Internal tools
+
+Restaurant Management Dashboard
+
+├── Today's Reservations
+├── Upcoming Reservations
+├── Reservation Status
+├── Customer Search
+├── Table Availability
+├── Staff Notes
+├── Basic Analytics
+└── Dashboard Settings
+
+
+
+               Customer
+                        │
+                        ▼
+             Public Restaurant Website
+       (WordPress + Elementor + ACF)
+                        │
+             View Menu
+             Reserve Table
+             Contact
+             Newsletter
+                        │
+                        ▼
+               Reservation API
+                        │
+                        ▼
+              Next.js Admin Dashboard
+                        │
+     ┌─────────────────────────────────┐
+     │ Today's Reservations            │
+     │ Upcoming Reservations           │
+     │ Customer Search                 │
+     │ Reservation Status              │
+     │ Table Availability              │
+     │ Staff Login                     │
+     │ Dashboard Analytics             │
+     └─────────────────────────────────┘
+
+
+
+
+Menu Feature:
+-Restaurant owner can add a menu item.
+-Restaurant owner can edit a menu item.
+-Restaurant owner can delete a menu item.
+-Customer can browse menu items.
+-Customer can filter by category.
+-Customer can see price.
+-Customer can view images.
+
+Non-Functional Requirements
+-Responsive
+-Loads quickly
+-Easy for owner to update
+-Accessible
+-SEO-friendly

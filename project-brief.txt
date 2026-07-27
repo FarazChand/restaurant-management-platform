@@ -1,0 +1,27 @@
+Project: Ember & Basil Italian Restaurant
+
+Goal:
+Increase reservations through a modern, responsive website.
+
+Target Audience:
+Families, couples, and professionals looking for authentic Italian dining.
+
+Primary Call to Action:
+Reserve a Table
+
+Pages:
+- Home
+- Menu
+- About
+- Reservations
+- Contact
+
+Brand Colors:
+- Primary: #8B0000
+- Secondary: #D4AF37
+- Background: #FFF8F0
+- Text: #2E2E2E
+
+Fonts:
+- Headings: Playfair Display
+- Body: Inter
