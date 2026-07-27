@@ -1,6 +1,7 @@
 Restaurant Management Platform
 ******************************
 
+https://github.com/FarazChand/restaurant-management-platform.git
 
 Note: These are general notes that I will be sorting into their own specific .txt files at a later time.
 
@@ -192,3 +193,25 @@ Non-Functional Requirements
 -Easy for owner to update
 -Accessible
 -SEO-friendly
+
+
+
+
+
+
+
+
+
+**************************
+How I implemented the website:
+
+
+1. Creating all pages first:
+- first step is to create all of the pages for the client website: Home, Menu, About, Reservations, Contact
+
+2. Configure all permalinks:
+- settings -> permalinks -> Permalink Structure -> Postname
+- makes the url for the pages readable and relevant
+- better for SEO and UX
+
+
